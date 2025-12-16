@@ -1,0 +1,32 @@
+.container {
+    margin-top: 50px;
+}
+.card {
+    margin-bottom: 20px;
+    background-color: #000000;
+    border-radius: 40px;
+}
+.card-header, .card-body {
+    color: #fbf9f9;
+}
+.card-title {
+    font-size: 1.25rem;
+}
+.gauge {
+    width: 100%;
+    height: 100px;
+    
+}
+
+.maindiv{
+    margin-top: 10px;
+    background-color: rgb(146, 204, 209);
+    border-radius: 50px;
+    padding: 10px;
+    height: 350px;
+    width: 1500px;
+}
+
+.maintopic{
+    color: rgb(0, 0, 0);
+}

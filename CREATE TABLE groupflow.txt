@@ -1,0 +1,8 @@
+CREATE TABLE groupflow (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    Modbus_1_Temperature FLOAT NOT NULL,      -- Temperature in Celsius
+    Modbus_1_Voltage FLOAT NOT NULL,          -- Voltage in Volts
+    Modbus_1_Flow_rate FLOAT NOT NULL,         -- Flow rate in cubic meters per hour
+    Modbus_1_Total_flow FLOAT NOT NULL,       -- Total flow in cubic meters
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP -- Automatically logs the time of reading
+);
